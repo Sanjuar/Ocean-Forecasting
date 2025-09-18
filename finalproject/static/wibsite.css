@@ -1,0 +1,144 @@
+
+body { 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('C:/Users/sanju/OneDrive/Desktop/ocean forcasting/craiyon_234737_In_the_depths_of_the_ocean__there_lies_a_mystical_saltwater_mountain_lake__Its_waters_are_crystal_cl.png') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+header {
+    background: rgba(0, 47, 75, 0.8);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between logo and text */
+}
+
+.logo {
+    height: 60px; /* Adjust logo size */
+    width: auto;
+}
+
+.branding {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+}
+
+.ocean {
+    font-size: 24px; /* Bigger OCEAN text */
+}
+
+.forecasting {
+    font-size: 18px; /* Smaller Forecasting text */
+}
+
+
+.branding {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: white;
+}
+
+.branding .ocean {
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.branding .forecasting {
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #00cfff;
+}
+
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00cfff;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('ocean-bg.jpg') no-repeat center center/cover;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.news-slider {
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+}
+
+.news-container {
+    display: flex;
+    animation: slide 10s linear infinite;
+}
+
+.news-item {
+    flex: 0 0 100%;
+    padding: 10px;
+    font-size: 18px;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #002f4b;
+}

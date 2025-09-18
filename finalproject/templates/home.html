@@ -1,0 +1,40 @@
+
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <title>Ocean Forecasting</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='website.css') }}">
+    <script defer src="{{ url_for('static', filename='website.js') }}"></script>
+    
+    <!-- Favicon Link -->
+    <link rel="icon" type="image/png" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="{{ url_for('static', filename='logo1.jpg') }}" alt="Ocean Logo" class="logo">
+            <div class="branding">
+                <span class="ocean">OCEAN</span>
+                <span class="forecasting">Forecasting</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('home')}}">Home</a></li>
+                <li><a href="{{url_for('about')}}">About</a></li>
+                <li><a href="{{url_for('new')}}">News</a></li>
+                <li><a href="{{url_for('weather')}}">Weather</a></li>
+                <li><a href="{{url_for('auth.signup')}}">Signup</a></li>
+                <li><a href="{{url_for('auth.login')}}">Login</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Connecting the World Around Ocean Forecasting</h1>
+    </section>
+
+    
+</body>
+</html>

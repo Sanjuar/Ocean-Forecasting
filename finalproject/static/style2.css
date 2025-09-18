@@ -1,0 +1,64 @@
+
+/* Ensure the body takes full viewport height and centers the form */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f8f8f8;
+    background-image:url('assets/ocean4.jpg');
+    background-size:cover; 
+
+}
+
+/* Centering the form container */
+.form-container {
+    width: 100%;
+    max-width: 350px; /* Smaller width */
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    text-align: center; /* Centers text inside */
+}
+
+/* Ensure form elements are aligned properly */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Make sure labels and inputs align properly */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+input {
+    width: 80%; /* Smaller input boxes */
+    padding: 5px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Centering the button */
+button {
+    margin-top: 15px;
+    width: 80%;
+    padding: 8px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}

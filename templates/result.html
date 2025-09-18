@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Forecasting</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='result.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Ocean Forecasting</h1>
+        <p>Your Model Predicted: <strong>{{ predicted }}
+         {% if prediction == 1 %}
+                    Cyclone Predicted
+                {% elif prediction == 0 %}
+                    No Cyclone
+                {% else %}
+                    Unknown
+                {% endif %}
+
+        </strong></p>
+        <a href="{{ url_for('ml.input_form') }}">Try again</a>
+        <a href="{{ url_for('auth.logout') }}">Logout</a>
+    </div>
+</body>
+</html>

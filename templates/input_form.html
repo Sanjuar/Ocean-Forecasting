@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyclone Data Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style2.css') }}">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Cyclone Forecasting</h2>
+        <form action="{{ url_for('ml.predict') }}" method="post">
+            <label for="sea_surface_temperature">Sea Surface Temperature</label>
+            <input type="text" id="sea_surface_temperature" name="sea_surface_temperature" required>
+
+            <label for="atmospheric_pressure">Atmospheric Pressure</label>
+            <input type="text" id="atmospheric_pressure" name="atmospheric_pressure" required>
+
+            <label for="humidity">Humidity</label>
+            <input type="text" id="humidity" name="humidity" required>
+
+            <label for="wind_shear">Wind Shear</label>
+            <input type="text" id="wind_shear" name="wind_shear" required>
+
+            <label for="vorticity">Vorticity</label>
+            <input type="text" id="vorticity" name="vorticity" required>
+
+            <label for="latitude">Latitude</label>
+            <input type="text" id="latitude" name="latitude" required>
+
+            <label for="ocean_depth">Ocean Depth</label>
+            <input type="text" id="ocean_depth" name="ocean_depth" required>
+
+            <label for="proximity_to_coastline">Proximity to Coastline</label>
+            <input type="text" id="proximity_to_coastline" name="proximity_to_coastline" required>
+
+            <label for="pre_existing_disturbance">Pre-existing Disturbance</label>
+            <input type="text" id="pre_existing_disturbance" name="pre_existing_disturbance" required>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <br>
+        {% if session.get('user_id') %}
+            <a href="{{ url_for('auth.logout') }}">Logout</a>
+        {% else %}
+            <a href="{{ url_for('auth.login') }}">Login</a>
+        {% endif %}
+    </div>
+</body>
+</html>
+

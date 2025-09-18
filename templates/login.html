@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='stylelogin.css') }}">
+</head>
+<body>
+
+  <!-- Video Background -->
+  <div class="video-container">
+    <video autoplay loop muted playsinline>
+      <source src="{{ url_for('static', filename='1918465-uhd_3840_2160_24fps.mp4') }}" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Login Form -->
+  <div class="login-container">
+    <h2>Login</h2>
+    <form action="{{ url_for('auth.login') }}" method="post">  <!-- ✅ Fixed Form -->
+      
+      <div class="input-group">
+        <label for="email">Email</label>  <!-- ✅ Fixed Label -->
+        <input type="email" id="email" name="email" placeholder="Your Email ID" required>
+      </div>
+      
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Your password" required>
+      </div>
+      
+      <button type="submit" class="login-btn">Login</button>
+    </form>
+
+    <!-- Forgot Password & Sign Up Links -->
+    <a href="{{ url_for('auth.reset_password') }}">Forgot Password?</a><br>
+    <a href="{{ url_for('auth.signup') }}">New user? Sign up here</a>
+  </div>
+
+</body>
+</html>
+

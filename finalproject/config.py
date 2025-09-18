@@ -1,0 +1,5 @@
+DB_HOST = "localhost"
+DB_USER = "root"
+DB_PASSWORD = "Sanju@29"
+DB_NAME = "ml_app"
+SECRET_KEY = "your_secret_key"

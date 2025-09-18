@@ -1,0 +1,67 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.background {
+  background-image: url('assets/ocean10.jpg'); 
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: rgb(34, 8, 151);
+  text-align: center;
+}
+
+header h1 {
+  margin-top: 20px;
+  font-size: 2.5em;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+main {
+  margin-top: 30px;
+  padding: 20px;
+}
+
+section {
+  margin: 30px 0;
+}
+
+section h2 {
+  color: #033a45;
+}
+
+section ul {
+  text-align: left;
+  margin: 20px auto;
+  display: inline-block;
+  padding: 0;
+  list-style: none;
+}
+
+section ul li::before {
+  content: '• ';
+  color: #00d4ff;
+}

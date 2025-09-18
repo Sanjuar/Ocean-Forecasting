@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Ocean News</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='new.css') }}">
+    <script defer src="{{ url_for('static', filename='new.js') }}"></script>
+    
+</head>
+<body>
+    <h1>🌊 Ocean News Explorer</h1>
+    <p class="subtitle">Discover the latest marine news worldwide</p>
+    
+    <div class="search-container">
+        <input type="text" id="search" placeholder="Search for ocean news..." value="ocean">
+        <button id="searchBtn">Search</button>
+    </div>
+    
+    <div id="loading">Loading latest ocean news...</div>
+    <div id="error" style="display:none"></div>
+    <div id="results"></div>
+    
+    <footer>
+        Powered by GNews API | Real-time news updates
+    </footer>
+
+   
+</body>
+</html>
