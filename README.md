@@ -34,7 +34,7 @@
 ## **4. DATABASE DESIGN**
 **4.1 ER Diagram**
 
-┌─────────────────┐         ┌─────────────────────────┐
+```┌─────────────────┐         ┌─────────────────────────┐
 │     users       │         │   oceanforcasting       │
 ├─────────────────┤         ├─────────────────────────┤
 │ id (PK)         │         │ id (PK)                 │
@@ -49,13 +49,13 @@
                             │ Pre_existing_Disturbance│
                             │ predicted_result        │
                             └─────────────────────────┘
-
+```
 
 
 
 ## **6. PROJECT STRUCTURE** 
 
-Ocean-Cyclone-Prediction/
+```Ocean-Cyclone-Prediction/
 │
 ├── app.py                      # Main Flask application entry point
 ├── config.py                   # Configuration settings
@@ -97,7 +97,7 @@ Ocean-Cyclone-Prediction/
 │       ├── ocean6.jpg
 │       ├── ocean10.jpg
 │       ├── ocean2.jpeg
-│       └── 1918465-uhd_3840_2160_24fps.mp4
+│       └── 1918465-uhd_3840_2160_24fps.mp4```
 │
 
                             
